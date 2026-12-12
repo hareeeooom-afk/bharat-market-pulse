@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime SQLite database (auto-generated from data/*.csv on startup)
+data/market.db
+data/market.db-wal
+data/market.db-shm
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
